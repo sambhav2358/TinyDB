@@ -11,7 +11,7 @@
 ![State](https://img.shields.io/badge/State-working-blue)
 ![Code Quality](https://img.shields.io/badge/Code%20quality-A-blue)
 
-TinyDB is a lightweight, high-performance database library for Android designed for effortless data persistence. Occupying less than **8KB**, it provides a streamlined alternative to SharedPreferences with support for multiple database instances and real-time data observers.
+TinyDB is a lightweight, high-performance database library for Android designed for effortless data persistence. It provides a streamlined alternative to SharedPreferences with support for multiple database instances and real-time data observers.
 
 ### Key Features
 * **Ultra-Lightweight:** Minimal impact on APK size (~5KB–8KB).
